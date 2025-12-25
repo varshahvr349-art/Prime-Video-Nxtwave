@@ -1,0 +1,16 @@
+/* Write your CSS here */
+.prime-video-card {
+  height: 100vh;
+
+  background-color: #000000;
+  background-size: cover;
+}
+.primeImg {
+  height: 30vh;
+  width: 206vh;
+}
+.prime-video-card-items {
+  height: 50vh;
+  width: 70vh;
+  padding-left: 100px;
+}
